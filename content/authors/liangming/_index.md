@@ -7,13 +7,13 @@ first_name: Liangming
 last_name: Pan
 
 # Date for sorting
-date: '2022-04'
+date: '2022-04-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Doctoral Alumnus (Apr '22). Thesis: Towards Generating Deep Questions from Text."
+role: "Doctoral Alumnus (Apr '22). Thesis: Towards Generating Deep Questions from Text.<BR/> <font color=red><strong>Research Achievement Award (RAA, '20); Dean's Graduate Research Excellence Award (DGA, '20)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

@@ -1,7 +1,7 @@
 ---
 title: 'NNOSE: Nearest Neighbor Occupational Skill Extraction'
 authors:
-- Mike Zhang
+- mikezhang
 - Rob van der Goot
 - min
 - Barbara Plank

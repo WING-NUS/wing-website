@@ -7,13 +7,13 @@ first_name: Varun
 last_name: Patro
 
 # Date for sorting
-date: '2016-00'
+date: '2016-01-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "UROP Alumnus (Spring '16)<BR/> Project: Verb Duration Discovery"
+role: "UROP Alumnus (Spring '16)<BR/> Project: Verb Duration Discovery<BR/> <font color=red><strong>VIP Awardee</strong></font>"
 
 # Organizations/Affiliations
 organizations:
@@ -28,5 +28,5 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Alumni
 ---

@@ -7,13 +7,13 @@ first_name: Sahej
 last_name: Agarwal
 
 # Date for sorting
-date: '2026-08'
+date: '2026-08-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "FYP Student (Aug '26) and UROP Student (Jan '25) Thesis: LitePruner: A Lightweight Realtime Token Pruner before Large Language Models<BR/> <font color=red><strong>VIP 10K Awardee</strong></font>"
+role: "FYP Student (Aug '26) and UROP Student (Jan '25) Thesis: LitePruner: A Lightweight Realtime Token Pruner before Large Language Models<BR/> <font color=red><strong>VIP 10K Awardee ('25)</strong></font>"
 
 # Organizations/Affiliations
 organizations:
@@ -57,7 +57,7 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
   - Undergraduate Students
-#  - Undergraduate / Intern Alumni
+#  - Undergraduate Alumni
 #  - Researchers
 ---
 Sahej is a second-year Computer Engineering undergraduate, currently pursuing a UROP project under Prof. Min-Yen Kan and Dr. Barid Xi Ai. His research focuses on making large language models more accessible to non-English speakers. Sahej is passionate about leveraging AI to solve real-world problems and drive meaningful impact.

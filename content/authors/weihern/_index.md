@@ -13,7 +13,7 @@ date: '2026-04-01'
 superuser: false
 
 # Role/position
-role: "FYP Student (Aug '25) Thesis: When Models Edit Too Much: On the Fidelity of Minimal Code Edits<BR/> <font color=red><strong>OUR Prize Awardee</strong></font>"
+role: "FYP Student (Aug '25) Thesis: When Models Edit Too Much: On the Fidelity of Minimal Code Edits<BR/> <font color=red><strong>Outstanding Undergraduate Researcher Prize (OURP, '26)</strong></font>"
 
 # Organizations/Affiliations
 organizations:
@@ -55,7 +55,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Alumni
 #  - Undergraduate Students
 #  - Researchers
 ---

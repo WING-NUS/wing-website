@@ -13,7 +13,7 @@ date: '2019-01-01'
 superuser: false
 
 # Role/position
-role: "Postdoctoral Alumnus and Associate Researcher ('10-'19) Information Retrieval and Recommender Systems Topics"
+role: "Postdoctoral Research Fellow and Associate Researcher ('10-'19) Information Retrieval and Recommender Systems Topics"
 
 # Organizations/Affiliations
 organizations:

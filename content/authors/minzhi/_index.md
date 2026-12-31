@@ -7,13 +7,13 @@ first_name: Minzhi (Ella)
 last_name: Li
 
 # Date for sorting
-date: '2026-08'
+date: '2026-08-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "A*STAR Doctoral Alumnus (Aug '26). Thesis: Towards Language Technology Evaluation Grounded in Human Judgment. <br/> Co-Supervised by <a href=\"https://www.a-star.edu.sg/cfar/about-cfar/our-team/dr-nancy-f-chen\">Nancy F. Chen</a> and <a href=\"https://raihanjoty.github.io/index.html\">Shafiq Joty</a>"
+role: "A*STAR Doctoral Alumnus (Aug '26). Thesis: Towards Language Technology Evaluation Grounded in Human Judgment. <br/> Co-Supervised by <a href=\"https://www.a-star.edu.sg/cfar/about-cfar/our-team/dr-nancy-f-chen\">Nancy F. Chen</a> and <a href=\"https://raihanjoty.github.io/index.html\">Shafiq Joty</a><BR/> <font color=red><strong>Research Achievement Award (RAA, '23, '26)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

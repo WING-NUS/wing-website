@@ -7,13 +7,13 @@ first_name: Yiwen
 last_name: Wang
 
 # Date for sorting
-date: '2025-06'
+date: '2025-06-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Research Intern Alumnus (Jun '25)"
+role: "Undergraduate Research Intern (Jun '25)"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'http://www.comp.nus.edu.sg'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Research Intern
+bio: Undergraduate Research Intern
 
 interests:
   - Symbolic Reasoning
@@ -62,7 +62,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Intern Alumni
 #  - Visitors / Interns
 #  - Researchers
 ---

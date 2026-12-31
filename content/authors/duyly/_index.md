@@ -7,7 +7,7 @@ first_name: Duy Khang
 last_name: Ly
 
 # Date for sorting
-date: '2009-00'
+date: '2009-01-01'
 
 # Is this the primary user of the site?
 superuser: false
@@ -28,5 +28,5 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Alumni
 ---

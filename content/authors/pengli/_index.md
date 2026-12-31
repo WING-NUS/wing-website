@@ -7,13 +7,13 @@ first_name: Peng
 last_name: Li
 
 # Date for sorting
-date: '2013-00'
+date: '2013-01-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Postgraduate Intern ('13; under NExT Search Centre)"
+role: "Visiting Doctoral Student ('13; under NExT Search Centre)"
 
 # Organizations/Affiliations
 organizations:
@@ -21,12 +21,12 @@ organizations:
     url: 
 
 # Short bio (displayed in user profile at end of posts)
-bio: Postgraduate Intern ('13). 
+bio: Visiting Doctoral Student ('13).
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Graduate Intern Alumni
 ---

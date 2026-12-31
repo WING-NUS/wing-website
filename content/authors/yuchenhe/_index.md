@@ -13,7 +13,7 @@ date: ''
 superuser: false
 
 # Role/position
-role: "UROP/FYP Alumnus<BR/> Thesis: Topics in MOOC Forums"
+role: "UROP/FYP Alumnus<BR/> UROP project: Instructor Intervention in MOOC Forums"
 
 # Organizations/Affiliations
 organizations:
@@ -28,5 +28,5 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Alumni
 ---

@@ -13,7 +13,7 @@ date: '2021-10-01'
 superuser: false
 
 # Role/position
-role: "Postdoctoral Alumnus ('22-'24). Scientific Document Processing Topics."
+role: "Postdoctoral Research Fellow ('22-'24). Scientific Document Processing Topics."
 
 # Organizations/Affiliations
 organizations:

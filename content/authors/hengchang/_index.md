@@ -7,7 +7,7 @@ first_name: Hengchang
 last_name: Hu
 
 # Date for sorting
-date: '2024-10'
+date: '2024-10-01'
 
 # Is this the primary user of the site?
 superuser: false
@@ -25,9 +25,6 @@ bio:  Doctoral Alumnus (Oct '24).
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false
-
-# Short bio (displayed in user profile at end of posts)
-bio: PhD Candidate August 2019 Intake
 
 interests:
   - Recommender Systems

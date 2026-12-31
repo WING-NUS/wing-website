@@ -7,13 +7,13 @@ first_name: Xiao
 last_name: Xu
 
 # Date for sorting
-date: '2023-09'
+date: '2023-09-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "CSC Postgraduate Visiting Student (Sep '23) Project: Vision Language Models"
+role: "Visiting Doctoral Student (Sep '23) Project: Vision Language Models"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'http://ir.hit.edu.cn/'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Visiting student; interests include Vision-Language Learning, Large Language Models. 
+bio: Visiting doctoral student; interests include Vision-Language Learning, Large Language Models.
 
 interests:
   - Artificial Intelligence
@@ -73,9 +73,9 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Graduate Intern Alumni
 #  - Visitors / Interns
 #  - Researchers
 ---
 
-Xiao Xu is a visiting student from Language Analysis Group at Research Center for Social Computing and Information Retrieval, China. He is interested in Vision-Language Learning and Large Language Models.
+Xiao Xu was a visiting doctoral student from Language Analysis Group at Research Center for Social Computing and Information Retrieval, China. He is interested in Vision-Language Learning and Large Language Models.

@@ -7,13 +7,16 @@ first_name: Yiding
 last_name: Ran
 
 # Date for sorting
-date: '2021-08'
+date: '2021-08-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "FYP Student (Aug '21); UROP Student (Aug '20).  FYP Thesis: Module Recommendation System"
+role: >-
+  FYP Alumna (Aug '21), UROP Alumna (Aug '20)<BR/>
+  FYP thesis: Job and Course RecSys<BR/>
+  UROP project: Course Recommendation
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +24,7 @@ organizations:
     url: 'http://www.comp.nus.edu.sg'
 
 # Short bio (displayed in user profile at end of posts)
-bio: FYP and UROP student 
+bio: Yiding Ran studied popularity bias and nearest-neighbor methods in course recommender systems at WING.
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
@@ -49,7 +52,10 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Alumni
 #  - Researchers
 ---
 
+Yiding Ran completed both projects at WING under the supervision of Min-Yen Kan. In her UROP, she investigated whether course recommender systems disproportionately favored popular courses.
+
+For her final year project, she continued studying popularity bias and evaluated how well k-nearest neighbors (kNN) methods performed on a module recommendation dataset.

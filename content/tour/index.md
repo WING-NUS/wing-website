@@ -24,8 +24,6 @@ sections:
           icon_pack: fas
           text: Join Us
           url: /contact/
-        content: |
-          📣 [Alert! We are looking for postdoctoral scholars in the areas of AI4Science, LLM Alignment and Fact-Checking!](/post/25-12-15-postdoc-ad/)
       - title: Retrieval Augmented Generation at STePS
         content: "RAG posters from CS6101 at 27th STePS!"
         align: center
@@ -36,26 +34,39 @@ sections:
               brightness: 0.7
           position: right
           color: '#666'
-      - title: ACL'24 @ Thailand
-        content: "Current WING and alumni at ACL '24 in Thailand!"
+      - title: CAPRI at NUS
+        content: "Yisong Miao presents CAPRI at the 2026 NUS Summer Research Internship seminar."
         align: center
         background:
           image:
-            filename: acl24.jpg
+            filename: tour-capri-presentation.webp
+            position: center
+            size: contain
             filters:
               brightness: 0.7
-          position: right
-          color: '#666'
-      - title: Our group social event in Nov 2025
-        content: "We had a hike at Macritchie Reservoir!"
+          color: '#242424'
+      - title: Above the MacRitchie canopy
+        content: "WING members pause above the canopy during the November 2025 MacRitchie hike."
         align: center
         background:
           image:
-            filename: macritchie.jpeg
+            filename: tour-macritchie-canopy.webp
+            position: center
+            size: contain
             filters:
               brightness: 0.7
-          position: center
-          color: '#666'
+          color: '#242424'
+      - title: WING at Kallang Bowl
+        content: "Group outing on 16 October 2026"
+        align: center
+        background:
+          image:
+            filename: kallang-bowl-2026-10-16.jpg
+            position: center
+            size: contain
+            filters:
+              brightness: 0.7
+          color: '#242424'
     design:
       # Slide height is automatic unless you force a specific height (e.g. '400px')
       slide_height: ''

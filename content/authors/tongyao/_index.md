@@ -7,13 +7,13 @@ first_name: Tongyao
 last_name: Zhu
 
 # Date for sorting
-date: '2023-01'
+date: '2023-01-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: IPP Doctoral Student (Jan '23; SEA)<BR/>Co-Supervised by <A HREF="https://wing.comp.nus.edu.sg/author/qian-liu/">Qian Liu</A>.<BR/> <font color=red><strong>Research Achievement Award (RAA, '25)</strong></font>
+role: IPP Doctoral Student (Jan '23; SEA)<BR/>Co-Supervised by <A HREF="https://wing.comp.nus.edu.sg/author/qian-liu/">Qian Liu</A>.<BR/> <font color=red><strong>Research Achievement Award (RAA, '25, '26)</strong></font>
 
 # Organizations/Affiliations
 organizations:

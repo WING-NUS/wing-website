@@ -7,13 +7,13 @@ first_name: Radhika
 last_name: Nikam
 
 # Date for sorting
-date: '2018-00'
+date: '2018-01-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Internship Alumnus (Spring '18)<BR/> Project: NUS MOOC Corpus, Crowdsourcing annotations to study instructor intervention"
+role: "Research Intern (Spring '18)<BR/> Project: NUS MOOC Corpus, Crowdsourcing annotations to study instructor intervention"
 
 # Organizations/Affiliations
 organizations:
@@ -21,12 +21,12 @@ organizations:
     url: https://www.comp.nus.edu.sg
 
 # Short bio (displayed in user profile at end of posts)
-bio: Internship Alumnus (Spring '18). 
+bio: Research Intern (Spring '18).
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Intern Alumni
 ---

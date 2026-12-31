@@ -7,7 +7,7 @@ first_name: George Po-Wei
 last_name: Huang
 
 # Date for sorting
-date: '2021-08'
+date: '2021-08-01'
 
 # Is this the primary user of the site?
 superuser: false
@@ -49,7 +49,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Alumni
 #  - Researchers
 ---
 

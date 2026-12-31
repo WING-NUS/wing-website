@@ -2,6 +2,7 @@ import json
 import os 
 import pandas as pd 
 import argparse
+from pathlib import Path
 
 '''
 ---
@@ -32,10 +33,21 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate / Intern Alumnus
+  - Undergraduate Alumni
 #  - Researchers
 ---
 '''
+
+def undergraduate_roster_group(role):
+    # The mixed roster also contains visiting graduate students.
+    role = role.strip()
+    if role.startswith(('Visiting Doctoral Student', 'Postgraduate Intern')):
+        return 'Graduate Intern Alumni'
+    if role.startswith(('Undergraduate Research Intern', 'Research Intern',
+                        'Internship Alumnus', 'SRI Intern')):
+        return 'Undergraduate Intern Alumni'
+    return 'Undergraduate Alumni'
+
 
 class Alumnus:
     def __init__(self, csvfp, Alumnus_type):
@@ -48,7 +60,6 @@ class Alumnus:
         self.existing_people_dir_subdirs = os.listdir(self.existing_people_dir)
         print(self.existing_people_dir_subdirs)
 
-        self.existing_people_name = ['George Huang', 'Po-Wei Huang']
         self.new_people_manual = ['Haochen Zhang', 'Shenhao Jiang']
         self.protection_list = ['Abhinav Ramesh Kashyap', 'Hengchang Hu', 'Ibrahim Taha Aksu']
     
@@ -70,11 +81,13 @@ class Alumnus:
         Alumnus_type2user_group = {
             'staff': 'Staff Alumni',
             'grad': 'Graduate Alumni', 
-            'undergrad': 'Undergraduate / Intern Alumni',
-            'gradintern': 'Undergraduate / Intern Alumni',
-            'secondary': 'Secondary School Alumni'
+            'gradintern': 'Graduate Intern Alumni',
+            'secondary': 'Pre-University Alumni'
         }
-        self.df['user_groups'] = Alumnus_type2user_group[self.Alumnus_type]
+        if self.Alumnus_type == 'undergrad':
+            self.df['user_groups'] = self.df['Role'].map(undergraduate_roster_group)
+        else:
+            self.df['user_groups'] = Alumnus_type2user_group[self.Alumnus_type]
 
         # check if "Institute" exist in the df, if not, create a new column "Institute" and set it to "National University of Singapore, School of Computing"
         if 'Institute' not in self.df.columns:
@@ -99,6 +112,19 @@ class Alumnus:
         if not os.path.exists(output_dir):
             os.makedirs(output_dir)
         print('looping through the dataframe')
+        # Older rosters can have different roles and slugs from the curated profiles.
+        existing_titles = {
+            line.removeprefix('title:').strip().strip('"').casefold()
+            for path in Path(output_dir).glob('*/_index.md')
+            for line in path.read_text(encoding='utf-8').splitlines()
+            if line.startswith('title:')
+        }
+        # These historical undergraduate rows already have curated profiles.
+        roster_names = {
+            'Po-Wei Huang': 'George Po-Wei Huang',
+            'Haochen Hon': 'Hao Chen Hon',
+            'Zhou You': 'You Zhou',
+        }
         for index, row in self.df.iterrows():
             # get the name of the person
             name = row['Name']
@@ -116,6 +142,11 @@ class Alumnus:
             #     continue
             sub_names = name.split(' ')
             new_alias = sub_names[0].lower() + sub_names[-1].lower()
+            if self.Alumnus_type != 'grad' and (
+                roster_names.get(name, name).strip().casefold() in existing_titles
+                or (Path(output_dir) / new_alias / '_index.md').exists()
+            ):
+                continue
             if self.Alumnus_type == 'grad':
                 if is_existing != 0:
                     new_alias = is_existing
@@ -138,8 +169,7 @@ class Alumnus:
             role_field = f"{role_field}. Thesis: {row['Interest']}."
 
         # Create webpage content based on template
-        if self.Alumnus_type == 'grad':
-            webpage_content = f'''---
+        webpage_content = f'''---
 # Display name
 title: {row['Name']}
 
@@ -151,7 +181,7 @@ last_name: {row['Name'].split()[-1]}
 superuser: false
 
 # Role/position
-role: "{role_field}"
+role: {json.dumps(role_field, ensure_ascii=False)}
 
 # Organizations/Affiliations
 organizations:
@@ -159,7 +189,7 @@ organizations:
     url: {row.get('Institute_webpage', '') if 'Institute_webpage' in row else ''}
 
 # Short bio (displayed in user profile at end of posts)
-bio: {row['Role']}. 
+bio: {json.dumps(row['Role'] + '.', ensure_ascii=False)}
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false

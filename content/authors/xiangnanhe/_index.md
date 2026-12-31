@@ -7,13 +7,13 @@ first_name: Xiangnan
 last_name: He
 
 # Date for sorting
-date: '2015-03'
+date: '2015-03-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Doctoral Alumnus (Mar '15). Thesis: Refining Relevance Signals in Web 2.0."
+role: "Doctoral Alumnus (Mar '15). Thesis: Refining Relevance Signals in Web 2.0.<BR/> <font color=red><strong>Research Achievement Award (RAA, '14)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

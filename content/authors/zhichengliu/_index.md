@@ -7,13 +7,13 @@ first_name: Zhicheng
 last_name: Liu
 
 # Date for sorting
-date: '2005-00'
+date: '2005-01-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Internship Alumnus (Fall '05)<BR/> Project: Map Spidering"
+role: "Research Intern (Fall '05)<BR/> Project: Map Spidering"
 
 # Organizations/Affiliations
 organizations:
@@ -21,12 +21,12 @@ organizations:
     url: https://www.comp.nus.edu.sg
 
 # Short bio (displayed in user profile at end of posts)
-bio: Internship Alumnus (Fall '05). 
+bio: Research Intern (Fall '05).
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Intern Alumni
 ---

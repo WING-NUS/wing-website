@@ -7,37 +7,32 @@ first_name: Hai-Tao
 last_name: Yu
 
 # Date for sorting
-date: '2025-01-01'
+date: '2025-04-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: Sabbatical Visiting Professor (2025)
+role: Sabbatical Visiting Professor (Apr–Sep '25)
 
 # Organizations/Affiliations
 organizations:
-  - name: Associate Professor, University of Tsukuba
-    url: 'https://ii-research-yu.github.io'
+  - name: University of Tsukuba
+    url: https://trios.tsukuba.ac.jp/en/researcher/0000003668
 
 # Short bio (displayed in user profile at end of posts)
-bio: Associate Professor at University of Tsukuba
+bio: Hai-Tao Yu visited WING on sabbatical from April to September 2025 and worked with students on information retrieval and language models.
 
 interests:
-  - Intelligent informatics
-  - Information security
-  - Multimedia database
-  - Intelligent robotics
-  - Human interface and interaction
-  - Web informatics
-  - Service informatics
-
+  - Conversational information retrieval
+  - Aligning large language models with human values
+  - Commonsense reasoning
 
 education:
   courses:
     - course: Doctor of Philosophy in Engineering
       institution: Tokushima University
-      date: '2013'
+      year: 2013
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
@@ -68,10 +63,12 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Faculty Collaborators
+  - Past Collaborators
 #  - Researchers
 ---
 
-Hai-Tao Yu is working at University of Tsukuba as a Tenured associate professor. He received the Ph.D. degree in 2013 from the Faculty of Engineering, University of Tokushima, Japan. His research focuses on Information Retrieval and Machine Learning. From Feb. 2015 to Jan. 2017, he was visiting at the IR group of School of Computing Science, University of Glasgow sponsored by University of Tsukuba. He is a member of IEEE and ACM. He is the co-organizer of the NTCIR tasks: Temporalia-2 and AKG.
+Hai-Tao Yu is an associate professor at the [University of Tsukuba](https://trios.tsukuba.ac.jp/en/researcher/0000003668). He spent his sabbatical at WING from April to September 2025. His research explores how search systems handle conversations, how to align large language models with human values, and how these models reason about everyday situations.
 
-(Information propagated from [here](https://ii-research-yu.github.io), please visit Hai-Tao's homepage for more details about his research!)
+[Zizhen Li]({{< relref "/authors/lizizhen" >}}) and Xinrong Wang were assigned final year projects with Yu. Li studied adaptive retrieval strategies for retrieval-augmented generation. Yu also helped organise the [CS6101 reading group]({{< relref "/event/cs6101-rag" >}}) on retrieval-augmented generation.
+
+Yu earned his PhD in engineering at Tokushima University in 2013. His [homepage](https://ii-research-yu.github.io/) lists his publications and other research activities.

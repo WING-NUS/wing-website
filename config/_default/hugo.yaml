@@ -25,7 +25,7 @@ paginate: 10
 enableEmoji: true
 enableRobotsTXT: true
 footnotereturnlinkcontents: <sup>^</sup>
-ignoreFiles: [\.ipynb$, .ipynb_checkpoints$, \.Rmd$, \.Rmarkdown$, _cache$]
+ignoreFiles: [\.ipynb$, .ipynb_checkpoints$, \.Rmd$, \.Rmarkdown$, _cache$, '(?i)(^|[/\\])AGENTS\.md$']
 permalinks:
   authors: '/author/:slug/'
   tags: '/tag/:slug/'
@@ -45,6 +45,7 @@ taxonomies:
   category: categories
   publication_type: publication_types
   author: authors
+  gallery_tag: gallery-tags
 markup:
   _merge: deep
 related:

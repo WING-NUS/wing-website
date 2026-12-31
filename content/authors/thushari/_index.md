@@ -7,7 +7,7 @@ first_name: Thushari
 last_name: Pahalage
 
 # Date for sorting
-date: '2024-07'
+date: '2024-07-01'
 
 # Is this the primary user of the site?
 superuser: false
@@ -21,7 +21,7 @@ organizations:
     url: 'https://genial.univ-lorraine.fr/'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Summer Research Intern (SRI Programme)
+bio: SRI Intern
 
 interests:
   - Machine Learning
@@ -64,9 +64,9 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Graduate Intern Alumni
 #  - Visitors / Interns
 #  - Researchers
 ---
 
-Thushari Pahalage is a Research Intern in WING Research Group and working for 2 months starting from July 2024. She is currently enrolled in the Erasmus Mundus Joint Masters Degree program in Green Networking And Cloud computing.
+Thushari Pahalage joined WING in July 2024 for a two-month Summer Research Internship (SRI) while pursuing an Erasmus Mundus joint master’s degree in green networking and cloud computing.

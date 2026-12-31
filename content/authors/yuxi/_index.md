@@ -7,13 +7,13 @@ first_name: Yuxi
 last_name: Xie
 
 # Date for sorting
-date: '2026-05'
+date: '2026-05-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Doctoral Alumnus (May '26). Thesis: Closed-Loop Scaling: Autonomous Improvement of LLM and LVLM Reasoning"
+role: "Doctoral Alumnus (May '26). Thesis: Closed-Loop Scaling: Autonomous Improvement of LLM and LVLM Reasoning<BR/> <font color=red><strong>Research Achievement Award (RAA, '23)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

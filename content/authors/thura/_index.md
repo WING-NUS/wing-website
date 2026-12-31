@@ -7,13 +7,13 @@ first_name: Thura
 last_name: Aung
 
 # Date for sorting
-date: '2026-05'
+date: '2026-05-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: SRI Research Intern (May '26)
+role: SRI Intern (May '26–Aug '26)
 
 # Organizations/Affiliations
 organizations:
@@ -60,7 +60,8 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Visitors / Interns
+  - Undergraduate Intern Alumni
 #  - Researchers
 ---
-Thura is a Summer Research Intern in WING Research Group and working for 10 weeks starting from May 2026 under the supervision of Prof. Min-Yen Kan alongside PhD student Tongyao Zhu. He is currently undergraduate student in KMITL, Thailand and his main interest is AI for Social Good.
+
+Thura joined WING in May 2026 for a ten-week Summer Research Internship (SRI) under the supervision of Prof. Min-Yen Kan, working alongside PhD student Tongyao Zhu. He studied at KMITL in Thailand and is interested in AI for social good.

@@ -7,13 +7,13 @@ first_name: Ojasv
 last_name: Kamal
 
 # Date for sorting
-date: '2021-08'
+date: '2021-08-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: Remote Undergraduate Intern (Aug '21)
+role: Undergraduate Research Intern (remote, Aug '21)
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'http://www.comp.nus.edu.sg'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Remote Undergraduate Intern
+bio: Undergraduate Research Intern (remote)
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
@@ -49,7 +49,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Intern Alumni
 #  - Researchers
 ---
 

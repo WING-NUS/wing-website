@@ -13,7 +13,7 @@ date: '2026-01-16'
 superuser: false
 
 # Role/position
-role: Masters Student (Jan '26)
+role: Masters Alumnus; Masters Student (Jan '26)
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'http://www.comp.nus.edu.sg'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Master's Student Jan 2026 Intake
+bio: Masters Alumnus, Jan 2026 Intake
 
 interests:
   - Trustworthy AI
@@ -62,8 +62,8 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Masters Students
+  - Masters Alumni
 #  - Researchers
 ---
 
-Noah Xinjie Cai is an M.Comp. student in the School of Computing at the National University of Singapore, currently supervised by Prof. Min-Yen Kan. His research interests lie in the broad field of Trustworthy AI. Specifically, he is currently investigating LLM sycophancy and developing possible mitigation strategies through model alignment.
+Noah Xinjie Cai was an M.Comp. student at WING under the supervision of Prof. Min-Yen Kan. His research focused on trustworthy AI, including LLM sycophancy and possible mitigation strategies through model alignment.

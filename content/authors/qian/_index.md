@@ -33,10 +33,10 @@ education:
   courses:
     - course: PhD (joint program, Beihang University & Microsoft Research Asia)
       institution: Beihang University & Microsoft Research Asia
-      date: '2022'
+      date: '2022-01-01'
     - course: B.S.
       institution: Beihang University
-      date: '2017'
+      date: '2017-01-01'
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
@@ -71,7 +71,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Faculty Collaborators
+  - Past Collaborators
 #  - Researchers
 ---
 

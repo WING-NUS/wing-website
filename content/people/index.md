@@ -41,9 +41,9 @@ sections:
 
   - block: hero
     content:
-      title: WING Alumni and Past Collaborators
+      title: WING Alumni
       caption: "WING with alumni @ ACL '24 (Bangkok, Thailand)"
-    design:
+    design: &archive_banner
       background:
         image: 
           filename: 'acl24-banner.jpg'
@@ -61,15 +61,31 @@ sections:
           - Staff Alumni
           - Doctoral Alumni
           - Masters Alumni
-          - Undergraduate / Intern Alumni
-          - Secondary School Alumni
-          - Past Collaborators
+          - Undergraduate Alumni
+          - Graduate Intern Alumni
+          - Undergraduate Intern Alumni
+          - Pre-University Alumni
       sort_by: Params.date
       sort_ascending: false
-    design:
+    design: &archive_listing
       show_interests: false
       show_role: true
       show_social: false
       show_avatar: false # hides photos in this listing only; profile pages still show them (see layouts/partials/blocks/people.html)
+
+  - block: hero
+    id: past-collaborators
+    content:
+      title: Past Collaborators
+      caption: "WING with alumni @ ACL '24 (Bangkok, Thailand)"
+    design: *archive_banner
+
+  - block: people
+    content:
+      user_groups:
+          - Past Collaborators
+      sort_by: Params.date
+      sort_ascending: false
+    design: *archive_listing
 
 ---

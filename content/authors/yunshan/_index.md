@@ -13,7 +13,7 @@ date: '2026-05-01'
 superuser: false
 
 # Role/position
-role: Research Collaborator
+role: Past Research Collaborator
 
 # Organizations/Affiliations
 organizations:
@@ -33,10 +33,10 @@ education:
   courses:
     - course: PhD in Computer Science
       institution: National University of Singapore
-      date: '2022'
+      date: '2022-01-01'
     - course: Bachelor in Communication Engineering
       institution: Beijing University of Posts and Telecommunications
-      date: '2015'
+      date: '2015-01-01'
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
@@ -65,7 +65,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Faculty Collaborators
+  - Past Collaborators
 #  - Researchers
 ---
 

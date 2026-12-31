@@ -13,7 +13,7 @@ date: '2012-12-01'
 superuser: false
 
 # Role/position
-role: "Postdoctoral Alumnus (Dec '12 - Jul '14) Social Media Topics"
+role: "Postdoctoral Research Fellow (Dec '12 - Jul '14) Social Media Topics"
 
 # Organizations/Affiliations
 organizations:

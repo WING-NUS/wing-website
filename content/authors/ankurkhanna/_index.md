@@ -7,26 +7,26 @@ first_name: Ankur
 last_name: Khanna
 
 # Date for sorting
-date: '2014-00'
+date: '2014-01-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
 
-role: "ISS Intern ('14; under CSIDM)"
+role: "Postgraduate Intern (ISS, '14; under CSIDM)"
 # Organizations/Affiliations
 organizations:
   - name: NUS
     url: 
 
 # Short bio (displayed in user profile at end of posts)
-bio: ISS Intern ('14). 
+bio: Postgraduate Intern (ISS)
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Graduate Intern Alumni
 ---

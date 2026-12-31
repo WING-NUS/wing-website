@@ -12,16 +12,13 @@ date: '2026-08-01'
 # Is this the primary user of the site?
 superuser: false
 
-# Role/position
-role: Masters Student (Aug '26)
+# No longer affiliated with WING.
+draft: true
 
 # Organizations/Affiliations
 organizations:
   - name: National University of Singapore, School of Computing
     url: 'http://www.comp.nus.edu.sg'
-
-# Short bio (displayed in user profile at end of posts)
-bio: Masters Student August 2026 Intake
 
 interests:
   - Agentic AI
@@ -69,9 +66,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
-user_groups:
-  - Masters Students
-#  - Researchers
+user_groups: []
 ---
 
 Junyao is a graduate student in School of Computing at National University of Singapore. He is currently conducting his dissertation under the guidance of Prof. Min-Yen Kan and Prof. Shuicheng Yan. His research interest primarily lies in agentic AI, large language models, reinforcement learning, and explainable artificial intelligence. He is working on agentic reinforcement learning stability and long-horizon terminal agents. Feel free to contact Junyao for potential collaborations.

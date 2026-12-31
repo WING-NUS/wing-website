@@ -7,13 +7,15 @@ first_name: Yong Kang
 last_name: Kou
 
 # Date for sorting
-date: '2022-08'
+date: '2022-08-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: FYP Alumnus (Aug '22)
+role: >-
+  FYP Alumnus (Aug '22)<BR/>
+  Thesis: Exploring Parameter Efficient NLP Methods for Vision Tasks: Adapters and Prompt-like Noise Maps
 
 # Organizations/Affiliations
 organizations:
@@ -49,7 +51,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Alumni
 #  - Researchers
 ---
 

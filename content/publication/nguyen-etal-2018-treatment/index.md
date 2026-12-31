@@ -1,7 +1,7 @@
 ---
 title: Treatment Side Effect Prediction from Online User-generated Content
 authors:
-- nguyenhoang
+- van-hoangnguyen
 - kaz
 - min
 - kishaloyhalder

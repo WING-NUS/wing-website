@@ -6,14 +6,16 @@ title: Haomeng Lu
 first_name: Haomeng
 last_name: Lu
 
-# Date for sorting
-date: '2026-01'
+# Graduation month for sorting
+date: '2026-12-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: FYP Student (Jan '26)
+role: >-
+  FYP Alumnus (Dec '26)<BR/>
+  Thesis: Standing on Experts’ Shoulders: Expert Research Trajectories for LLM Scientific Ideation
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +23,7 @@ organizations:
     url: 'http://www.comp.nus.edu.sg'
 
 # Short bio (displayed in user profile at end of posts)
-bio: I am an FYP student studying automatic scientific research and scientific knowledge representation.
+bio: Former FYP student studying automatic scientific research and scientific knowledge representation.
 
 interests:
   - LLM-based Agent Systems
@@ -58,8 +60,8 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate Students
+  - Undergraduate Alumni
 #  - Researchers
 ---
 
-Lu Haomeng is an FYP student joined our group in 2024.
+Lu Haomeng joined WING as an FYP student in 2024.

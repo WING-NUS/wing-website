@@ -7,13 +7,13 @@ first_name: Divyajyoti
 last_name: Panda
 
 # Date for sorting
-date: '2024-05'
+date: '2024-05-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Remote Intern (May - Dec '24) Project: Language Annotation in English-Bengali Code-Mixed Sentences"
+role: "Postgraduate Intern (remote, May–Dec '24) Project: Language Annotation in English-Bengali Code-Mixed Sentences"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'https://www.usc.edu/'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Research Intern
+bio: Postgraduate Intern (remote)
 
 interests:
   - Machine Learning
@@ -69,10 +69,9 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Graduate Intern Alumni
 #  - Visitors / Interns
 #  - Researchers
 ---
 
-Divyajyoti Panda is an intern in WING Research Group and working from May 2024. He is a master's student of Computer Science in USC and has interests in machine translation and transliteration, and large language models.
-
+Divyajyoti Panda was a remote postgraduate intern at WING from May to December 2024 while pursuing a master’s degree in computer science at USC. His interests include machine translation, transliteration and large language models.

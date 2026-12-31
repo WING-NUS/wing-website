@@ -7,13 +7,13 @@ first_name: Hang
 last_name: Cui
 
 # Date for sorting
-date: '2006-07'
+date: '2006-07-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Doctoral Alumnus (Jul. '06). Thesis: Generic Soft Patterns for Question Answering.<BR/> <font color=red><strong>Best Doctoral Thesis</strong></font>"
+role: "Doctoral Alumnus (Jul. '06). Thesis: Generic Soft Patterns for Question Answering.<BR/> <font color=red><strong>Best Doctoral Thesis</strong></font><BR/> <font color=red><strong>Dean's Graduate Award ('03–'04)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

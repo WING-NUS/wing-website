@@ -13,7 +13,7 @@ date: '2026-01-01'
 superuser: false
 
 # Role/position
-role: Masters Student (Jan '26) <br/> Co-Supervised by <a href="https://wing.comp.nus.edu.sg/author/hai-tao-yu/">Hai-Tao Yu</a>
+role: Masters Alumnus; Masters Student (Jan '26) <br/> Co-Supervised by <a href="https://wing.comp.nus.edu.sg/author/hai-tao-yu/">Hai-Tao Yu</a>
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'http://www.comp.nus.edu.sg'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Masters Student Jan 2026 Intake
+bio: Masters Alumnus, Jan 2026 Intake
 
 interests:
   - LLM Alignment
@@ -62,8 +62,8 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Masters Students
+  - Masters Alumni
 #  - Researchers
 ---
 
-Jiecheng is a M.S. student in School of Computing at National University of Singapore. He is currently under the supervision of Prof. Min-Yen Kan and Prof. Hai-Tao Yu. His research interest primarily lies on LLM ethics and LLM alignment. He is working on evaluating and improving LLMs' moral alignment with human preferences. He is also interested in investigating LLMs' culture bias. Feel free to contact Jiecheng for discussions.
+Jiecheng was a master's student at WING under the supervision of Prof. Min-Yen Kan and Prof. Hai-Tao Yu. His research focused on LLM ethics and alignment, including evaluating and improving LLMs' moral alignment with human preferences and investigating cultural bias.
